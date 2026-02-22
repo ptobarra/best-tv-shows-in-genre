@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "best-tv-shows-in-genre"
+version = "0.1.0"
+description = "Select the highest-rated TV series name for a requested genre."
+authors = ["ptobarra <12190195+ptobarra@users.noreply.github.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+fastapi = "^0.104.0"
+uvicorn = "^0.24.0"
+requests = "^2.31.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
